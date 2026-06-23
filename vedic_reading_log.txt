@@ -1,0 +1,17 @@
+EXECUTION LOG
+============================================================
+
+001. [INPUT EXTRACTOR] Parsed birth data: 05/11/2000 16:04 @ Vadodara
+002. [GEOCODER] Vadodara → (22.29731°, 73.19426°), tz=Asia/Kolkata, offset=+05:30
+003. [D1 FOUNDATION] Rasi chart computed. Lagna=Pisces, Planets=['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu']
+004. [DASHA] Vimshottari computed: {'Jupiter': {'Type': 'Dasa', 'TechnicalName': 'JupiterPD1', 'Lord': 'Jupiter', 'ParentLord': None, 'Description': 'Jupit
+005. [D10 DASHAMSHA] Career chart computed
+006. [D2 HORA] Wealth chart computed
+007. [D6 SHASHTHAMSA] Health chart computed
+008. [D9 NAVAMSHA] Marriage chart computed
+009. [VARGA COLLECTOR] Fan-in complete. Charts: ['d1', 'd10', 'd2', 'd6', 'd9', 'dasha']. Missing: None.
+010. [SYNTH_CAREER] HuggingFace career reading generated
+011. [SYNTH_HEALTH] HuggingFace health reading generated
+012. [SYNTH_MARRIAGE] HuggingFace marriage reading generated
+013. [SYNTH_WEALTH] HuggingFace wealth reading generated
+014. [FINAL REPORT] Complete report assembled

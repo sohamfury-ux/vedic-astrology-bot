@@ -1,0 +1,257 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║           VEDIC ASTROLOGY READING (JYOTISH KUNDALI ANALYSIS)         ║
+║            LangGraph · VedAstro · HuggingFace Inference API          ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  Birth City   : Vadodara                                              ║
+║  Birth Date   : 05/11/2000                                            ║
+║  Birth Time   : 16:04 (UTC+05:30)║
+║  Coordinates  : 22.2973°N / 73.1943°E                              ║
+║  ────────────────────────────────────────────────────────────────────║
+║  LLM Backend : HuggingFace Inference API                             ║
+║    Model       : deepseek-ai/DeepSeek-V4-Pro                         ║
+║    Ephemeris   : Swiss Ephemeris via VedAstro (Lahiri Ayanamsa)      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+──────────────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════════════
+EXECUTIVE OVERVIEW
+════════════════════════════════════════════════════════════════════
+
+With Pisces rising, your core nature is fluid, deeply empathetic, and spiritually inclined, seeking meaning beyond the material. Yet the profound gathering of your Lagna lord Jupiter alongside the Sun, Moon, Mercury, and Venus in the secretive eighth house of Libra layers your temperament with an intensity that veils a natural mysticism. You navigate life as a quiet investigator of the soul, drawn to transformation, psychology, or hidden truths, while the blending of solar confidence and lunar sensitivity in this stellium makes you magnetically complex—a dreamer who must repeatedly surrender to emotional depths in order to realize a purpose of inner healing and creative rebirth.
+
+Your current life phase is shaped by the long Jupiter Dasha, which awakens the very stellium that defines your chart. As Jupiter, the great benefic, illuminates the eighth house, this period presses you toward wisdom through intimate experiences, philosophical study, and untangling karmic patterns. Within this broader Jupiterian tide, the sub-periods of Mercury and Venus now bring concrete fruits: intellectual sharpness, financial gains through communication or trade, and the fulfillment of relational and artistic desires, yet always filtered through the eighth house’s demand for authenticity and release. Thus, this is a time of significant inner expansion where material and emotional rewards arrive in tandem with a deepening acceptance of life’s impermanence.
+──────────────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════════════
+CHART DATA SUMMARY
+════════════════════════════════════════════════════════════════════
+
+  Lagna (Ascendant): Pisces
+
+  PLANET POSITIONS  (D1 Rasi Chart — Lahiri Ayanamsa)
+  ──────────────────────────────────────────────────────────────────────
+  Sun        │ Sign: {'Name': 'Libra', 'DegreesIn': {'DegreeMinuteSecond': "19° 27' 15", 'TotalDegrees': '19.454166666666666'}} │ House: Unknown   │ Nakshatra: Swathi - 4 (Pada Unknown)
+  Moon       │ Sign: {'Name': 'Libra', 'DegreesIn': {'DegreeMinuteSecond': "19° 27' 15", 'TotalDegrees': '19.454166666666666'}} │ House: Unknown   │ Nakshatra: Swathi - 4 (Pada Unknown)
+  Mars       │ Sign: Unknown          │ House: Unknown   │ Nakshatra: Swathi - 4 (Pada Unknown)
+  Mercury    │ Sign: {'Name': 'Libra', 'DegreesIn': {'DegreeMinuteSecond': "19° 27' 15", 'TotalDegrees': '19.454166666666666'}} │ House: House8    │ Nakshatra: Unknown (Pada Unknown)
+  Jupiter    │ Sign: {'Name': 'Libra', 'DegreesIn': {'DegreeMinuteSecond': "19° 27' 15", 'TotalDegrees': '19.454166666666666'}} │ House: House8    │ Nakshatra: Swathi - 4 (Pada Unknown)
+  Venus      │ Sign: {'Name': 'Libra', 'DegreesIn': {'DegreeMinuteSecond': "19° 27' 15", 'TotalDegrees': '19.454166666666666'}} │ House: Unknown   │ Nakshatra: Swathi - 4 (Pada Unknown)
+  Saturn     │ Sign: Unknown          │ House: House8    │ Nakshatra: Unknown (Pada Unknown)
+  Rahu       │ Sign: Unknown          │ House: Unknown   │ Nakshatra: Unknown (Pada Unknown)
+  Ketu       │ Sign: Unknown          │ House: Unknown   │ Nakshatra: Unknown (Pada Unknown)
+
+  HOUSE SIGNS  (D1 Rasi Chart)
+  ──────────────────────────────────────────────────────────────────────
+  House1   │ Sign: Unknown          │ Occupants: empty                │ Aspected by: none
+  House2   │ Sign: Aries            │ Occupants: empty                │ Aspected by: none
+  House3   │ Sign: Unknown          │ Occupants: empty                │ Aspected by: none
+  House4   │ Sign: Gemini           │ Occupants: empty                │ Aspected by: none
+  House5   │ Sign: Unknown          │ Occupants: empty                │ Aspected by: none
+  House6   │ Sign: Unknown          │ Occupants: empty                │ Aspected by: Moon
+  House7   │ Sign: Unknown          │ Occupants: empty                │ Aspected by: none
+  House8   │ Sign: Unknown          │ Occupants: empty                │ Aspected by: none
+  House9   │ Sign: Scorpio          │ Occupants: empty                │ Aspected by: none
+  House10  │ Sign: Unknown          │ Occupants: empty                │ Aspected by: Mars, Rahu
+  House11  │ Sign: Capricorn        │ Occupants: empty                │ Aspected by: Jupiter
+  House12  │ Sign: Aquarius         │ Occupants: empty                │ Aspected by: Saturn
+──────────────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════════════
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+CURRENT VIMSHOTTARI DASHA PERIOD
+═
+
+{
+  "Jupiter": {
+    "Type": "Dasa",
+    "TechnicalName": "JupiterPD1",
+    "Lord": "Jupiter",
+    "ParentLord": null,
+    "Description": "Jupiter Dasa",
+    "Nature": "Neutral",
+    "SubDasas": {
+      "Mercury": {
+        "Type": "Bhukti",
+        "TechnicalName": "MercuryPD2",
+        "Lord": "Mercury",
+        "ParentLord": "Jupiter",
+        "Description": "Increase of wealth, good and auspicious works in the house, communion with relatives, happy, increase of knowledge, acquisition of wealth through trade, favour from rulers, material comforts, perfect practice of hospitality, gain through knowledge in fine arts, birth of a well-favoured child, advantages from superiors.",
+        "Nature": "Good",
+        "SubDasas": {
+          "Venus": {
+            "Type": "Antaram",
+            "TechnicalName": "VenusPD3",
+            "Lord": "Venus",
+            "ParentLord": "Mercury",
+            "Description": "Appointment, wealth, reputation, gain of money, savings, development of sons and grandsons, jewels, good and delicious meals, marital happiness, auspicious works, reunion of the family, good success in profession or business, gain of land in the month of Taurus or Libra, much enjoyment, relatives, friends, peace of mind, acquisition of valuables, troubles from females and odium of public.",
+            "Nature": "Good"
+          }
+        }
+      }
+    }
+  }
+}
+
+──────────────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════════════
+CAREER & PROFESSIONAL LIFE READING
+════════════════════════════════════════════════════════════════════
+
+
+
+──────────────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════════════
+HEALTH & VITALITY READING
+════════════════════════════════════════════════════════════════════
+
+
+
+──────────────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════════════
+MARRIAGE & RELATIONSHIPS READING
+════════════════════════════════════════════════════════════════════
+
+
+
+──────────────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════════════
+WEALTH & FINANCIAL PROSPERITY READING
+════════════════════════════════════════════════════════════════════
+
+
+
+
+╔══════════════════════════════════════════════════════════════════════╗
+║                             END OF READING                           ║
+╚══════════════════════════════════════════════════════════════════════╝

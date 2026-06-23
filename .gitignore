@@ -1,0 +1,17 @@
+# Environments
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Environment variables (secrets)
+.env
+
+# Generated log and report files (optional, but recommended)
+vedic_reading_log.txt
+vedic_reading_report.txt
